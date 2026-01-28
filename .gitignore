@@ -1,4 +1,2 @@
 assets/admin/push_config.json
-*.json
 *.zip
-.env
