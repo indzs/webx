@@ -11,6 +11,7 @@ return [
     
     'central_domains' => [
         'webx2.inds.dev', // Your main domain
+        'webx.test',
     ],
     
     'bootstrappers' => [

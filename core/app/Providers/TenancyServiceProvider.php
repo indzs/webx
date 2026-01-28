@@ -43,17 +43,21 @@ class TenancyServiceProvider extends ServiceProvider
 
     public function boot()
     {
+         $this->bootEvents();
+        $this->mapTenantRoutes();
+    }
+
+     protected function bootEvents()
+    {
         foreach ($this->events() as $event => $listeners) {
             foreach ($listeners as $listener) {
                 if ($listener instanceof JobPipeline) {
-                    $listener->send(fn ($event) => $event->tenant)->register();
-                } else {
-                    Event::listen($event, $listener);
+                    $listener = $listener->toListener();
                 }
+
+                Event::listen($event, $listener);
             }
         }
-
-        $this->mapTenantRoutes();
     }
 
     protected function mapTenantRoutes()
