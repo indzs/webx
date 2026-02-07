@@ -1,0 +1,44 @@
+{
+    "logo_favicon": {
+        "keyword": ["branding", "identity", "logo upload", "site branding", "brand identity","favicon","website icon","website favicon","website logo"],
+        "title": "Logo and Favicon",
+        "subtitle": "Upload your logo and favicon here.",
+        "icon": "las la-images",
+        "route_name": "admin.setting.logo.icon"
+    },
+    "system_configuration": {
+        "keyword": ["basic modules", "control", "modules", "system", "configuration settings", "system control","force ssl","force secure password","email control","sms control","verification control","push notification control","language control","mobile verification","email verification","in app payment"],
+        "title": "System Configuration",
+        "subtitle": "Control all of the basic modules of the system.",
+        "icon": "las la-cogs",
+        "route_name": "admin.setting.system.configuration"
+    },
+    "notification_setting": {
+        "keyword": ["email configuration","sms configure","push notification configure","email setting","sms setting","push notification setting","firebase setting","firebase control","email template","sms template","push notification template","notification template","smtp","sendgrid","send grid","mailjet","mail jet","php","nexmo","clickatell","click a tell","infobip","info bip","message bird","sms broadcast","twilio","text magic","custom api","template setting","global template","global notification"],
+        "title": "Notification Setting",
+        "subtitle": "Control and configure overall notification elements of the system.",
+        "icon": "las la-bell",
+        "route_name": "admin.setting.notification.global.push"
+    },
+    "language": {
+        "keyword": ["language", "localize", "translation", "translate", "internationalization", "language settings", "localization settings", "translation settings", "configure languages", "configure localization"],
+        "title": "Language",
+        "subtitle": "Configure your required languages and keywords to localize the system.",
+        "icon": "las la-language",
+        "route_name": "admin.language.manage"
+    },
+    "pop_up_ads_configuration": {
+        "keyword": ["Ads Configuration", "pop-up ads", "google ads", "google adMob", "Ads", "Ads settings", "google adMob settings"],
+        "title": "Pop-up Ads Configuration",
+        "subtitle": "Manage your Pop-up ads.",
+        "icon": "las la-ad",
+        "route_name": "admin.ads.popup"
+    },
+    "google_adMob_configuration": {
+        "keyword": ["Ads Configuration", "pop-up ads", "google ads", "google adMob", "Ads", "Ads settings", "google adMob settings"],
+        "title": "Google AdMob Configuration",
+        "subtitle": "Manage your google adMob.",
+        "icon": "las la-ad",
+        "route_name": "admin.ads.index"
+    }
+}
