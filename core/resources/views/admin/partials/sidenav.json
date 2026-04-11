@@ -1,0 +1,166 @@
+{
+
+    "app_setting": {
+        "keyword": ["App Setting", "Settings", "Application Settings", "App Config"],
+        "title": "App Setting",
+        "icon": "las la-life-ring",
+        "route_name": "admin.app.setting",
+        "menu_active": "admin.app.setting"
+    },
+    "tenant": {
+        "keyword": [],
+        "title": "Tenant  managment",
+        "icon": "las la-life-ring",
+        "route_name": "admin.tenants.index",
+        "menu_active": "admin.tenants.index"
+    },
+    "on_board_screen": {
+        "title": "On Board Screen",
+        "icon": "las la-mobile",
+        "menu_active": "admin.on.board*",
+        "submenu": [
+            {
+                "keyword": ["Walk Through", "On Board", "Introduction", "Tutorial"],
+                "title": "Walk Through",
+                "route_name": "admin.on.board.index",
+                "menu_active": "admin.on.board.index*",
+                "params": {
+                    "user_id": ""
+                }
+            },
+            {
+                "keyword": ["Screen Style", "On Board", "Screen Design", "Design"],
+                "title": "Screen Style",
+                "route_name": "admin.on.board.screens",
+                "menu_active": "admin.on.board.screens*",
+                "params": {
+                    "user_id": ""
+                }
+            }
+        ]
+    },
+    "app_navigation": {
+        "title": "App Navigation",
+        "icon": "las la-list",
+        "menu_active": ["admin.navbar.*", "admin.drawer.*"],
+        "submenu": [
+            {
+                "keyword": ["Navigation Item", "Navbar", "Menu Item", "Nav Item"],
+                "title": "Navigation Item",
+                "route_name": "admin.navbar.index",
+                "menu_active": "admin.navbar.index*",
+                "params": {
+                    "user_id": ""
+                }
+            },
+            {
+                "keyword": ["Drawer Item", "Drawer Menu", "Drawer Navigation", "Nav Drawer"],
+                "title": "Drawer Item",
+                "route_name": "admin.drawer.index",
+                "menu_active": "admin.drawer.index*",
+                "params": {
+                    "user_id": ""
+                }
+            }
+        ]
+    },
+    "floating_buttons": {
+        "keyword": ["Floating Buttons", "Buttons", "Floating Actions"],
+        "title": "Floating Buttons",
+        "icon": "las la-plus-circle",
+        "route_name": "admin.floating.button.index",
+        "menu_active": "admin.floating.*"
+    },
+    "loader": {
+        "keyword": ["Loader", "Loading", "Spinner"],
+        "title": "Loader",
+        "icon": "las la-spinner",
+        "route_name": "admin.loader",
+        "menu_active": "admin.loader*"
+    },
+    "social_icons": {
+        "keyword": ["Social Icons", "Social Media", "Share Icons"],
+        "title": "Social Icons",
+        "icon": "las la-share-alt-square",
+        "route_name": "admin.social.index",
+        "menu_active": "admin.social.*"
+    },
+    "push_notification": {
+        "keyword": ["System Setting", "setting", "System configuration", "System preferences", "Configuration management", "System setup"],
+            "title": "Push Notification",
+            "icon": "las la-bell",
+            "menu_active": ["admin.report.notification.history", "admin.setting.notification*"],
+            "submenu": [
+                {
+                    "title": "Send Now",
+                    "route_name": "admin.setting.notification.push",
+                    "menu_active": "admin.setting.notification.push*"
+                },
+                {
+                    "title": "History",
+                    "route_name": "admin.report.notification.history",
+                    "menu_active": "admin.report.notification.history*"
+                }
+            ]
+    },
+
+    "system_setting": {
+        "keyword": ["System Setting", "setting", "System configuration", "System preferences", "Configuration management", "System setup"],
+        "title": "System Setting",
+        "icon": "las la-life-ring",
+        "route_name": "admin.setting.system",
+        "menu_active": [
+            "admin.setting.system",
+            "admin.setting.system.configuration",
+            "admin.setting.logo.icon",
+            "admin.language.manage",
+            "admin.ads.popup",
+            "admin.ads.index",
+            "admin.language.key",
+            "admin.setting.notification.global.push",
+            "admin.setting.notification.push",
+            "admin.setting.notification.templates",
+            "admin.setting.notification.template.edit",
+            "admin.setting.app.purchase"
+        ]
+    },
+    "extra": {
+        "title": "Extra",
+        "icon": "la la-server",
+        "menu_active": "admin.system*",
+        "counters": ["updateAvailable"],
+        "submenu": [{
+                "keyword": ["Application", "System", "Application management", "Application settings", "System information","version","laravel","timezone"],
+                "title": "Application",
+                "route_name": "admin.system.info",
+                "menu_active": "admin.system.info"
+            },
+            {
+                "keyword": ["Server", "System", "Server management", "Server settings", "System information","version","php version","software","ip address","server ip address","server port","http host"],
+                "title": "Server",
+                "route_name": "admin.system.server.info",
+                "menu_active": "admin.system.server.info"
+            },
+            {
+                "keyword": ["Cache", "System", "Cache management", "Cache optimization", "System performance","clear cache"],
+                "title": "Cache",
+                "route_name": "admin.system.optimize",
+                "menu_active": "admin.system.optimize"
+            },
+            {
+                "keyword": ["Update", "System", "Update management", "System update", "Software updates","version update","upgrade","latest version"],
+                "title": "Update",
+                "route_name": "admin.system.update",
+                "menu_active": "admin.system.update*",
+                "counter":"updateAvailable"
+            }
+        ]
+    },
+    "report_and_request": {
+        "keyword": ["Report & Request", "Report and Request", "Reports and Requests", "Reporting and Requests", "Report management", "Request management","feature request","bug report"],
+        "title": "Report & Request",
+        "icon": "las la-bug",
+        "route_name": "admin.request.report",
+        "menu_active": "admin.request.report"
+    }
+}

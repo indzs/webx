@@ -1,0 +1,32 @@
+[04-Feb-2026 04:05:22 UTC] PHP Fatal error:  Class App\Models\Tenant contains 1 abstract method and must therefore be declared abstract or implement the remaining methods (Stancl\Tenancy\Contracts\TenantWithDatabase::database) in /home4/cs3inbjo/webx2.inds.dev/core/app/Models/Tenant.php on line 9
+[04-Feb-2026 07:03:21 UTC] PHP Fatal error:  Cannot redeclare App\Models\Tenant::isActive() in /home4/cs3inbjo/webx2.inds.dev/core/app/Models/Tenant.php on line 48
+[05-Feb-2026 11:53:03 UTC] PHP Parse error:  syntax error, unexpected identifier "Route", expecting ")" in /home4/cs3inbjo/webx2.inds.dev/core/bootstrap/app.php on line 36
+[05-Feb-2026 11:54:23 UTC] PHP Parse error:  syntax error, unexpected identifier "Route", expecting ")" in /home4/cs3inbjo/webx2.inds.dev/core/bootstrap/app.php on line 36
+[05-Feb-2026 12:05:41 UTC] PHP Fatal error:  Uncaught Illuminate\Contracts\Container\BindingResolutionException: Target [Illuminate\Contracts\Debug\ExceptionHandler] is not instantiable while building [Spatie\LaravelIgnition\IgnitionServiceProvider]. in /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Container/Container.php:1216
+Stack trace:
+#0 /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Container/Container.php(968): Illuminate\Container\Container->notInstantiable('Illuminate\\Cont...')
+#1 /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Container/Container.php(832): Illuminate\Container\Container->build('Illuminate\\Cont...')
+#2 /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array, true)
+#3 /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Container/Container.php(763): Illuminate\Foundation\Application->resolve('Illuminate\\Cont...', Array)
+#4 /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#5 /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(291): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#6 /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(221): Illuminate\Foundation\Bootstrap\HandleExceptions->getExceptionHandler()
+#7 /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(198): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#8 /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(258): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#9 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#10 {main}
+  thrown in /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 1216
+[05-Feb-2026 12:06:04 UTC] PHP Fatal error:  Uncaught Illuminate\Contracts\Container\BindingResolutionException: Target [Illuminate\Contracts\Debug\ExceptionHandler] is not instantiable while building [Spatie\LaravelIgnition\IgnitionServiceProvider]. in /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Container/Container.php:1216
+Stack trace:
+#0 /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Container/Container.php(968): Illuminate\Container\Container->notInstantiable('Illuminate\\Cont...')
+#1 /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Container/Container.php(832): Illuminate\Container\Container->build('Illuminate\\Cont...')
+#2 /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array, true)
+#3 /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Container/Container.php(763): Illuminate\Foundation\Application->resolve('Illuminate\\Cont...', Array)
+#4 /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#5 /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(291): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#6 /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(221): Illuminate\Foundation\Bootstrap\HandleExceptions->getExceptionHandler()
+#7 /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(198): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#8 /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(258): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#9 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#10 {main}
+  thrown in /home4/cs3inbjo/webx2.inds.dev/core/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 1216
